@@ -1,0 +1,6 @@
+{
+  "name": "Melody Baby Shop",
+  "description": "Toko perlengkapan bayi modern di Palembang. Temukan pakaian bayi, perawatan, mainan, hingga kebutuhan harian si kecil dalam satu tempat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
