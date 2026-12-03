@@ -1,20 +1,36 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Melody Baby Shop
 
-# Run and deploy your AI Studio app
+Website katalog perlengkapan bayi untuk Melody Baby Shop di Palembang. Pengunjung bisa melihat koleksi, mencari produk, lalu menanyakan harga dan stok langsung ke toko.
 
-This contains everything you need to run your app locally.
+## Fitur
 
-View your app in AI Studio: https://ai.studio/apps/28112c58-a2f4-4c1c-b227-0a52e755c9c3
+- Katalog produk dengan filter kategori, pencarian, dan pilihan pengurutan.
+- Detail produk dalam jendela pop-up.
+- Tombol WhatsApp dengan pesan yang sudah memuat nama produk.
+- Informasi toko, jam operasional, peta lokasi, dan tautan Instagram.
+- Galeri, ulasan pelanggan, promo, serta navigasi yang menyesuaikan perangkat seluler.
+- Tampilan responsif dengan animasi yang mengikuti pengaturan reduced motion perangkat.
 
-## Run Locally
+## Menjalankan secara lokal
 
-**Prerequisites:**  Node.js
+Persyaratan: Node.js dan npm.
 
+```bash
+npm install
+npm run dev
+```
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Vite menjalankan situs di `http://localhost:3000`.
+
+## Pemeriksaan dan build
+
+```bash
+npm run lint
+npm run build
+npm run preview
+```
+
+## Teknologi
+
+React, TypeScript, Vite, Tailwind CSS, Motion, dan Lucide React.
+
