@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { AnimatePresence, motion, useReducedMotion } from 'motion/react';
 import { Menu, MessageCircle, X } from 'lucide-react';
 import { buildWhatsAppUrl, STORE_INFO } from '../data/products';
+import { withBaseUrl } from '../utils/assetUrl';
 
 interface NavLinkItem {
   id: string;
@@ -78,7 +79,7 @@ export function Navbar() {
         >
           <span className="inline-flex h-10 w-10 items-center justify-center overflow-hidden rounded-xl border border-[#DFB995]/70 bg-white p-0.5 shadow-xs shrink-0">
             <img
-              src={STORE_INFO.logoUrl}
+              src={withBaseUrl(STORE_INFO.logoUrl)}
               alt="Logo Melody Baby Shop"
               className="h-full w-full rounded-lg object-contain"
             />

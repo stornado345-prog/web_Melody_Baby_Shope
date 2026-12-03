@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import { Sparkles } from 'lucide-react';
+import { withBaseUrl } from '../utils/assetUrl';
 
 interface ResilientImageProps {
   src: string;
@@ -36,7 +37,7 @@ export function ResilientImage({
 
   return (
     <img
-      src={src}
+      src={withBaseUrl(src)}
       alt={alt}
       loading={eager ? 'eager' : 'lazy'}
       decoding="async"
