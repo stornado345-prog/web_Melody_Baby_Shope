@@ -1,6 +1,7 @@
 import { motion, useReducedMotion } from 'motion/react';
 import { Instagram, MapPin, MessageCircle } from 'lucide-react';
 import { buildWhatsAppUrl, STORE_INFO } from '../data/products';
+import { withBaseUrl } from '../utils/assetUrl';
 import { fadeInUpVariants } from '../utils/animations';
 
 const FOOTER_LINKS = [
@@ -30,7 +31,7 @@ export function Footer() {
             >
               <span className="inline-flex h-11 w-11 items-center justify-center overflow-hidden rounded-xl border border-[#DFB995]/75 bg-white p-0.5 shadow-xs">
                 <img
-                  src={STORE_INFO.logoUrl}
+                  src={withBaseUrl(STORE_INFO.logoUrl)}
                   alt="Logo Melody Baby Shop"
                   className="h-full w-full rounded-lg object-contain"
                 />
